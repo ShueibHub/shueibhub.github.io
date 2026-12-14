@@ -1,1 +1,2074 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="author" content="ShueibHub">
+  <meta name="description" content="الموقع الشخصي لـ ShueibHub، مطوّر مستقل يشارك تطبيقات Android وأدواته البرمجية، ومنها KeyForge لإدارة Keystore وتوقيع APK وProgForge لوحة مفاتيح مخصصة للبرمجة وWin11Forge تجربة سطح مكتب بستايل ويندوز 11.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
+  <link rel="canonical" href="https://shueibhub.github.io/">
+  <link rel="icon" type="image/webp" href="https://cdn.jsdelivr.net/gh/ShueibHub/ShueibHub-Forge@main/Shueibhub.webp">
+  <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/ShueibHub/ShueibHub-Forge@main/Shueibhub.webp">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ShueibHub | Forge">
+  <meta property="og:locale" content="ar_IQ">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://shueibhub.github.io/">
+  <meta property="og:title" content="ShueibHub | Forge – مطوّر مستقل وتطبيقات Android">
+  <meta property="og:description" content="الموقع الشخصي لـ ShueibHub. تعرّف على مشاريعه وتطبيقاته، ومنها KeyForge وProgForge وWin11Forge.">
+  <meta property="og:image" content="https://cdn.jsdelivr.net/gh/ShueibHub/ShueibHub-Forge@main/shueibhubbanner.webp">
+  <meta property="og:image:alt" content="ShueibHub | Forge">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://shueibhub.github.io/">
+  <meta name="twitter:title" content="ShueibHub | Forge – Independent Developer & Android Apps">
+  <meta name="twitter:description" content="Discover ShueibHub's Android applications and software projects, including KeyForge, ProgForge and Win11Forge.">
+  <meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/ShueibHub/ShueibHub-Forge@main/shueibhubbanner.webp">
+
+  <title>ShueibHub | Forge – مطوّر مستقل وتطبيقات Android</title>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://shueibhub.github.io/#website",
+        "url": "https://shueibhub.github.io/",
+        "name": "ShueibHub | Forge",
+        "description": "الموقع الشخصي لـ ShueibHub، مطوّر مستقل يشارك تطبيقات Android وأدواته البرمجية.",
+        "inLanguage": ["ar", "en"],
+        "publisher": {
+          "@id": "https://shueibhub.github.io/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://shueibhub.github.io/#person",
+        "name": "ShueibHub",
+        "url": "https://shueibhub.github.io/",
+        "email": "mailto:shueibhub@proton.me",
+        "sameAs": [
+          "https://www.youtube.com/@ShueibHub",
+          "https://github.com/ShueibHub/ShueibHub-Forge"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://shueibhub.github.io/#keyforge",
+        "name": "KeyForge",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Android",
+        "softwareVersion": "2.0",
+        "description": "تطبيق Android لإدارة ملفات Keystore وتوقيع ملفات APK والتحقق من التوقيعات والشهادات، مع نسخ احتياطية مشفّرة ومعالجة محلية دون إنترنت.",
+        "image": "https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/ic_keyforge.jpg",
+        "downloadUrl": "https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0/KeyForge-v1.0.apk",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": {
+          "@id": "https://shueibhub.github.io/#person"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://shueibhub.github.io/#progforge",
+        "name": "ProgForge",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android",
+        "softwareVersion": "1.0",
+        "description": "لوحة مفاتيح للمطورين على Android، توفر الرموز البرمجية ومفاتيح Tab وEsc وأسهم المؤشر، مع تخصيص كامل للتخطيط وتحكم بحجم الكيبورد عبر ForgeFlex.",
+        "image": "https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/ic_progforge.jpg",
+        "downloadUrl": "https://github.com/ShueibHub/ShueibHub-Forge/releases/download/v1.0/ProgForge-v1.0.apk",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": {
+          "@id": "https://shueibhub.github.io/#person"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://shueibhub.github.io/#win11forge",
+        "name": "Win11Forge",
+        "applicationCategory": "DesktopEnhancementApplication",
+        "operatingSystem": "Android",
+        "softwareVersion": "1.0",
+        "description": "سطح مكتب بستايل ويندوز 11 على Android، مبني بـ Jetpack Compose وMaterial3، ويشمل مستكشف ملفات ومشغل وسائط وعارض PDF ومحرر نصوص.",
+        "image": "https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/ic_win11forge.jpg",
+        "downloadUrl": "https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0v/Win11Forge-v1.0.apk",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": {
+          "@id": "https://shueibhub.github.io/#person"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #000000;
+      --container: #121212;
+      --variant: #1a1a1a;
+      --line: #2e2e2e;
+      --text: #f2f2f2;
+      --muted: #a8a8a8;
+      --accent: #8a2bff;
+      --accent-text: #a25cff;
+      --on-accent: #ffffff;
+      --max: 1060px;
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #ffffff;
+        --container: #f4f4f4;
+        --variant: #f1f1f1;
+        --line: #e0e0e0;
+        --text: #111111;
+        --muted: #5f5f5f;
+        --accent-text: #8a2bff;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html {
+      background: var(--bg);
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+      color: var(--text);
+      background: var(--bg);
+      font-family: Roboto, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.65;
+      letter-spacing: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      letter-spacing: 0;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .topbar {
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+
+    .brand-name {
+      direction: ltr;
+      text-align: left;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .language-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 9px 4px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      transition: color .15s ease;
+    }
+
+    .language-btn:hover {
+      color: var(--text);
+    }
+
+    main {
+      min-height: calc(100vh - 160px);
+    }
+
+    .page {
+      display: none;
+      padding: 32px 0 44px;
+    }
+
+    .page.active {
+      display: block;
+      animation: page-in .25s ease both;
+    }
+
+    @keyframes page-in {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .page-title {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 4vw, 38px);
+      line-height: 1.25;
+      font-weight: 700;
+    }
+
+    .page-subtitle {
+      color: var(--muted);
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .home-banner {
+      width: 100%;
+      height: clamp(155px, 29vw, 285px);
+      object-fit: cover;
+      object-position: center;
+      border-radius: var(--radius-lg);
+      background: var(--container);
+    }
+
+    .home-copy {
+      max-width: 760px;
+      padding-top: 30px;
+    }
+
+    .home-copy h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4vw, 38px);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    .home-copy p {
+      color: var(--muted);
+      max-width: 700px;
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.95;
+    }
+
+    .home-note {
+      margin-top: 18px !important;
+      font-size: 14px !important;
+    }
+
+    .stat {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 30px;
+      padding: 20px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      animation: page-in .4s ease both;
+    }
+
+    .stat-icon {
+      flex: 0 0 30px;
+      width: 30px;
+      height: 30px;
+      color: var(--accent);
+    }
+
+    .stat-text {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+      min-width: 0;
+    }
+
+    .stat-value {
+      direction: ltr;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .home-projects {
+      margin-top: 34px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .plain-link {
+      color: var(--accent-text);
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      text-underline-offset: 4px;
+      transition: text-decoration-color .15s ease;
+    }
+
+    .plain-link:hover {
+      text-decoration-color: currentColor;
+    }
+
+    .shortcuts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .shortcuts-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      margin-bottom: 8px;
+      padding: 10px 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .shortcut {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      padding: 11px 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: var(--container);
+      transition: background .15s ease, border-color .15s ease;
+    }
+
+    .shortcut:hover {
+      background: var(--variant);
+    }
+
+    .shortcut.active {
+      border-color: var(--accent);
+    }
+
+    .shortcut img {
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      object-fit: cover;
+    }
+
+    .shortcut-text {
+      display: block;
+      min-width: 0;
+      line-height: 1.4;
+    }
+
+    .shortcut-name,
+    .shortcut-kind {
+      display: block;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .shortcut-name {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .shortcut-kind {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .shortcut.active .shortcut-name {
+      color: var(--accent-text);
+    }
+
+    .projects-head {
+      margin-bottom: 22px;
+    }
+
+    .project {
+      padding: 36px 0 12px;
+      scroll-margin-top: 76px;
+    }
+
+    .project + .project {
+      margin-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    .project-main {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .app-icon {
+      width: 92px;
+      height: 92px;
+      border-radius: 21px;
+      object-fit: cover;
+    }
+
+    .project-heading {
+      margin: 2px 0 0;
+    }
+
+    .project-heading h2 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .app-role {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .project-version {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .project-description {
+      max-width: 760px;
+      color: var(--muted);
+      margin: 10px 0 20px;
+      font-size: 15px;
+      line-height: 1.95;
+    }
+
+    .project-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .download-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 26px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: var(--on-accent);
+      font-size: 14px;
+      font-weight: 600;
+      transition: opacity .15s ease;
+    }
+
+    .download-link:hover {
+      opacity: .88;
+    }
+
+    .feature-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      margin-top: 32px;
+    }
+
+    .feature {
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    .feature h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.85;
+    }
+
+    .screenshots-title {
+      margin: 34px 0 16px;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .screenshots {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .progforge-screenshots {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .keyforge-screenshots {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .win11forge-screenshots {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .screenshot {
+      display: block;
+    }
+
+    .screenshot img {
+      width: 100%;
+      aspect-ratio: 9 / 18;
+      object-fit: contain;
+      border-radius: var(--radius-sm);
+      transition: opacity .15s ease;
+    }
+
+    .win11forge-screenshots .screenshot img {
+      aspect-ratio: 16 / 9;
+    }
+
+    .screenshot:hover img {
+      opacity: .88;
+    }
+
+    .faq {
+      margin-top: 36px;
+      padding-top: 36px;
+      border-top: 1px solid var(--line);
+    }
+
+    .faq-title {
+      margin: 0 0 14px;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 60px;
+      padding: 12px 10px;
+      cursor: pointer;
+      list-style: none;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.6;
+      transition: background .15s ease, color .15s ease;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: "";
+      flex: 0 0 8px;
+      width: 8px;
+      height: 8px;
+      margin-bottom: 4px;
+      border-right: 2px solid var(--muted);
+      border-bottom: 2px solid var(--muted);
+      transform: rotate(45deg);
+      transition: transform .2s ease, border-color .15s ease;
+    }
+
+    .faq-item summary:hover {
+      background: var(--container);
+      color: var(--accent-text);
+    }
+
+    .faq-item[open] summary {
+      color: var(--accent-text);
+    }
+
+    .faq-item[open] summary::after {
+      margin-bottom: -4px;
+      border-color: var(--accent-text);
+      transform: rotate(-135deg);
+    }
+
+    .faq-item p {
+      max-width: 760px;
+      margin: 0;
+      padding: 0 10px 20px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.95;
+    }
+
+    .about-intro {
+      max-width: 680px;
+      margin: 8px 0 28px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .link-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .link-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+      padding: 13px 10px;
+      border-bottom: 1px solid var(--line);
+      transition: background .15s ease;
+    }
+
+    .link-row:hover {
+      background: var(--container);
+    }
+
+    .link-row:hover .link-name {
+      color: var(--accent-text);
+    }
+
+    .link-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .link-icon {
+      flex: 0 0 26px;
+      width: 26px;
+      height: 26px;
+      color: var(--muted);
+    }
+
+    .link-name {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+      transition: color .15s ease;
+    }
+
+    .link-description {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 1px;
+    }
+
+    .link-arrow {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .bottom-nav {
+      position: fixed;
+      z-index: 50;
+      inset-inline: 0;
+      bottom: 0;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      background: var(--bg);
+      border-top: 1px solid var(--line);
+    }
+
+    .bottom-nav-inner {
+      width: min(560px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tab {
+      height: 68px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+      transition: color .2s ease;
+    }
+
+    .tab svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .tab span {
+      padding-bottom: 1px;
+      border-bottom: 2px solid var(--accent);
+      line-height: 1.3;
+      opacity: 0;
+      transition: opacity .2s ease;
+    }
+
+    .tab:hover {
+      color: var(--text);
+    }
+
+    .tab.active,
+    .tab.active:hover {
+      color: var(--accent);
+    }
+
+    .tab.active span {
+      color: var(--accent-text);
+      opacity: 1;
+    }
+
+    footer {
+      padding: 6px 0 4px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-name {
+      direction: ltr;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .lightbox {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      margin: 0;
+      padding: 12px 16px max(14px, env(safe-area-inset-bottom));
+      border: 0;
+      color: #f2f2f2;
+      background: #000000;
+    }
+
+    .lightbox[open] {
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      gap: 12px;
+    }
+
+    .lightbox-bar,
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .lightbox-controls {
+      justify-content: center;
+      gap: 28px;
+    }
+
+    .lightbox-count {
+      direction: ltr;
+      color: #a8a8a8;
+      font-size: 13px;
+    }
+
+    .lightbox-stage {
+      min-height: 0;
+      touch-action: pan-y pinch-zoom;
+    }
+
+    .lightbox-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .lightbox-btn {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      color: #f2f2f2;
+      background: #1a1a1a;
+      cursor: pointer;
+    }
+
+    .lightbox-btn svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    [dir="rtl"] .chevron {
+      transform: scaleX(-1);
+    }
+
+    body:has(.lightbox[open]) {
+      overflow: hidden;
+    }
+
+    @media (max-width: 760px) {
+      .screenshots,
+      .progforge-screenshots,
+      .keyforge-screenshots,
+      .win11forge-screenshots {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 12px;
+        padding-bottom: 8px;
+        scrollbar-width: none;
+      }
+
+      .screenshots::-webkit-scrollbar {
+        display: none;
+      }
+
+      .screenshot {
+        flex: 0 0 min(58%, 250px);
+        scroll-snap-align: start;
+      }
+
+      .win11forge-screenshots .screenshot {
+        flex: 0 0 min(82%, 340px);
+      }
+
+      .container {
+        width: min(var(--max), calc(100% - 32px));
+      }
+
+      .topbar-inner {
+        min-height: 62px;
+      }
+
+      .brand img {
+        width: 36px;
+        height: 36px;
+      }
+
+      .brand-name {
+        font-size: 15px;
+      }
+
+      .page {
+        padding-top: 24px;
+      }
+
+      .feature-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .link-address {
+        display: none;
+      }
+
+      .project {
+        padding-top: 28px;
+      }
+
+      .faq {
+        margin-top: 28px;
+        padding-top: 28px;
+      }
+
+      .shortcut {
+        flex-direction: column;
+        justify-content: center;
+        gap: 7px;
+        padding: 12px 6px;
+        text-align: center;
+      }
+
+      .shortcut-name {
+        font-size: 14px;
+      }
+
+      .shortcuts-sticky .shortcut {
+        padding: 9px 6px;
+      }
+
+      .shortcuts-sticky .shortcut-kind {
+        display: none;
+      }
+
+      .stat-value {
+        font-size: 28px;
+      }
+    }
+
+    @media (max-width: 430px) {
+      .project-main {
+        grid-template-columns: 68px minmax(0, 1fr);
+        gap: 14px;
+      }
+
+      .app-icon {
+        width: 68px;
+        height: 68px;
+        border-radius: 16px;
+      }
+
+      .project-heading h2 {
+        font-size: 24px;
+      }
+
+      .app-role {
+        font-size: 14px;
+      }
+
+      .project-description {
+        font-size: 14px;
+      }
+
+      .project-actions {
+        gap: 16px;
+      }
+
+      .footer-inner {
+        justify-content: center;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#home" aria-label="ShueibHub | Forge">
+        <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ShueibHub-Forge@main/Shueibhub.webp" alt="شعار ShueibHub | Forge">
+        <span class="brand-name">ShueibHub | Forge</span>
+      </a>
+
+      <button class="language-btn" id="language-toggle" type="button" aria-label="Switch to English">English</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page active" id="page-home" data-page="home">
+      <img
+        class="home-banner"
+        src="https://cdn.jsdelivr.net/gh/ShueibHub/ShueibHub-Forge@main/shueibhubbanner.webp"
+        alt="بانر ShueibHub | Forge، الموقع الشخصي للمطوّر المستقل"
+        fetchpriority="high"
+      >
+
+      <div class="home-copy">
+        <h1 data-i18n="homeTitle">نبذة عن ShueibHub | Forge</h1>
+
+        <p data-i18n="homeText">
+          ShueibHub | Forge هو الاسم الذي أستخدمه كمطوّر مستقل لمشاركة تطبيقاتي ومشاريعي. أعمل على تطوير تطبيقات وأدوات رقمية، وأنشر هنا معلوماتها وروابطها وتحديثاتها.
+        </p>
+
+        <p class="home-note" data-i18n="homeNote">
+          هذا الموقع هو المكان الذي أجمع فيه مشاريعي وروابطها.
+        </p>
+      </div>
+
+      <div class="stat" id="downloads-stat" hidden>
+        <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 4v11"/>
+          <path d="m7 11 5 5 5-5"/>
+          <path d="M5 20h14"/>
+        </svg>
+        <div class="stat-text">
+          <strong class="stat-value" id="downloads-value">...</strong>
+          <span class="stat-label" data-i18n="downloadsLabel">إجمالي تنزيلات تطبيقاتي على جميع المنصات</span>
+        </div>
+      </div>
+
+      <div class="home-projects">
+        <div class="section-head">
+          <h2 data-i18n="homeProjects">مشاريعي</h2>
+          <a class="plain-link" href="#projects" data-i18n="viewAll">عرض الكل</a>
+        </div>
+        <div class="shortcuts">
+        <a class="shortcut" href="#keyforge" data-jump="keyforge">
+          <img src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/ic_keyforge.jpg" alt="" width="44" height="44">
+          <span class="shortcut-text">
+            <span class="shortcut-name">KeyForge</span>
+            <span class="shortcut-kind" data-i18n="keyforgeKind">توقيع APK</span>
+          </span>
+        </a>
+        <a class="shortcut" href="#progforge" data-jump="progforge">
+          <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/ic_progforge.jpg" alt="" width="44" height="44">
+          <span class="shortcut-text">
+            <span class="shortcut-name">ProgForge</span>
+            <span class="shortcut-kind" data-i18n="progforgeKind">لوحة مفاتيح</span>
+          </span>
+        </a>
+        <a class="shortcut" href="#win11forge" data-jump="win11forge">
+          <img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/ic_win11forge.jpg" alt="" width="44" height="44">
+          <span class="shortcut-text">
+            <span class="shortcut-name">Win11Forge</span>
+            <span class="shortcut-kind" data-i18n="win11forgeKind">سطح مكتب</span>
+          </span>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="page-projects" data-page="projects">
+      <div class="projects-head">
+        <h1 class="page-title" data-i18n="projectsTitle">المشاريع</h1>
+        <p class="page-subtitle" data-i18n="projectsSubtitle">التطبيقات التي أعمل عليها.</p>
+      </div>
+
+      <nav class="shortcuts shortcuts-sticky" aria-label="اختصارات المشاريع" data-i18n-aria="shortcutsLabel">
+        <a class="shortcut" href="#keyforge" data-jump="keyforge">
+          <img src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/ic_keyforge.jpg" alt="" width="44" height="44">
+          <span class="shortcut-text">
+            <span class="shortcut-name">KeyForge</span>
+            <span class="shortcut-kind" data-i18n="keyforgeKind">توقيع APK</span>
+          </span>
+        </a>
+        <a class="shortcut" href="#progforge" data-jump="progforge">
+          <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/ic_progforge.jpg" alt="" width="44" height="44">
+          <span class="shortcut-text">
+            <span class="shortcut-name">ProgForge</span>
+            <span class="shortcut-kind" data-i18n="progforgeKind">لوحة مفاتيح</span>
+          </span>
+        </a>
+        <a class="shortcut" href="#win11forge" data-jump="win11forge">
+          <img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/ic_win11forge.jpg" alt="" width="44" height="44">
+          <span class="shortcut-text">
+            <span class="shortcut-name">Win11Forge</span>
+            <span class="shortcut-kind" data-i18n="win11forgeKind">سطح مكتب</span>
+          </span>
+        </a>
+      </nav>
+
+      <article class="project" id="keyforge">
+        <div class="project-main">
+          <img
+            class="app-icon"
+            src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/ic_keyforge.jpg"
+            alt="أيقونة تطبيق KeyForge لنظام Android"
+            data-i18n-alt="keyforgeIconAlt"
+            width="88"
+            height="88"
+          >
+
+          <div>
+            <div class="project-heading">
+              <h2>
+                <span class="app-name">KeyForge</span>
+                <span class="app-role" data-i18n="keyforgeRole">أداة توقيع APK وإدارة Keystore للأندرويد</span>
+              </h2>
+              <span class="project-version" data-i18n="keyforgeVersion">الإصدار 2.0 · Android</span>
+            </div>
+
+            <p class="project-description" data-i18n="keyforgeDescription">
+              KeyForge أداة متكاملة على Android لإدارة ملفات Keystore وتوقيع تطبيقات APK. أنشئ مفاتيحك أو استوردها، ووقّع ملفات APK بنظم التوقيع V1 وV2 وV3، وافحص التوقيعات والشهادات، واحفظ نسخًا احتياطية مشفّرة. كل شيء يُعالَج محليًا على جهازك دون إنترنت.
+            </p>
+
+            <div class="project-actions">
+              <a
+                class="download-link"
+                href="https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0/KeyForge-v1.0.apk"
+                download
+                data-i18n="downloadButton"
+              >تنزيل APK</a>
+
+              <a
+                class="plain-link"
+                href="https://github.com/ShueibHub/ShueibHub-Forge"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="repoLink"
+              >عرض المستودع</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-list">
+          <div class="feature">
+            <h3 data-i18n="keyforgeFeature1Title">إدارة ملفات Keystore</h3>
+            <p data-i18n="keyforgeFeature1Text">إنشاء ملفات JKS وPKCS12 واستيرادها وعرض بياناتها وتصديرها.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="keyforgeFeature2Title">توقيع والتحقق</h3>
+            <p data-i18n="keyforgeFeature2Text">توقيع APK بنظم V1 وV2 وV3، والتحقق من التوقيع والشهادة وبصماتها.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="keyforgeFeature3Title">خصوصية كاملة</h3>
+            <p data-i18n="keyforgeFeature3Text">نسخ احتياطية مشفّرة بـ AES-GCM، ومعالجة محلية دون صلاحية إنترنت.</p>
+          </div>
+        </div>
+
+        <h3 class="screenshots-title" data-i18n="screenshotsTitle">صور من التطبيق</h3>
+
+        <div class="screenshots keyforge-screenshots">
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv1.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv1.jpg" alt="لقطة شاشة 1 من تطبيق KeyForge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv2.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv2.jpg" alt="لقطة شاشة 2 من تطبيق KeyForge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv3.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv3.jpg" alt="لقطة شاشة 3 من تطبيق KeyForge" loading="lazy">
+          </a>
+        </div>
+      </article>
+
+      <article class="project" id="progforge">
+        <div class="project-main">
+          <img
+            class="app-icon"
+            src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/ic_progforge.jpg"
+            alt="أيقونة تطبيق ProgForge لنظام Android"
+            data-i18n-alt="progforgeIconAlt"
+            width="88"
+            height="88"
+          >
+
+          <div>
+            <div class="project-heading">
+              <h2>
+                <span class="app-name">ProgForge</span>
+                <span class="app-role" data-i18n="progforgeRole">لوحة مفاتيح للمبرمجين والمطورين على أندرويد</span>
+              </h2>
+              <span class="project-version" data-i18n="progforgeVersion">الإصدار 1.0 · Android</span>
+            </div>
+
+            <p class="project-description" data-i18n="progforgeDescription">
+              ProgForge لوحة مفاتيح للمطورين على Android، تضع الرموز البرمجية ومفاتيح Tab وEsc وأسهم المؤشر في متناول يدك. خصّص أزرارك واحفظ تخطيطاتك، وغيّر حجم الكيبورد بحرية مع ForgeFlex، وهي لا تعرف ما تكتبه ولا تحفظه.
+            </p>
+
+            <div class="project-actions">
+              <a
+                class="download-link"
+                href="https://github.com/ShueibHub/ShueibHub-Forge/releases/download/v1.0/ProgForge-v1.0.apk"
+                download
+                data-i18n="downloadButton"
+              >تنزيل APK</a>
+
+              <a
+                class="plain-link"
+                href="https://github.com/ShueibHub/ShueibHub-Forge"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="repoLink"
+              >عرض المستودع</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-list">
+          <div class="feature">
+            <h3 data-i18n="progforgeFeature1Title">مصممة للكود</h3>
+            <p data-i18n="progforgeFeature1Text">رموز برمجية سريعة، وإغلاق تلقائي للأقواس وعلامات الاقتباس، وضغطة مطوّلة لرموز إضافية.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="progforgeFeature2Title">تخطيطك الخاص</h3>
+            <p data-i18n="progforgeFeature2Text">أضف الأزرار واحذفها وغيّر حجمها ورتّبها بالسحب، ثم احفظ تخطيطاتك.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="progforgeFeature3Title">ForgeFlex</h3>
+            <p data-i18n="progforgeFeature3Text">تحكّم بعرض الكيبورد وارتفاعه، وحرّكه كنافذة عائمة، وحرّك المؤشر بالسحب.</p>
+          </div>
+        </div>
+
+        <h3 class="screenshots-title" data-i18n="screenshotsTitle">صور من التطبيق</h3>
+
+        <div class="screenshots progforge-screenshots">
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv1.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv1.jpg" alt="لقطة شاشة 1 من تطبيق ProgForge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv2.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv2.jpg" alt="لقطة شاشة 2 من تطبيق ProgForge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv3.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv3.jpg" alt="لقطة شاشة 3 من تطبيق ProgForge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv4.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv4.jpg" alt="لقطة شاشة 4 من تطبيق ProgForge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv5.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/progforgepv5.jpg" alt="لقطة شاشة 5 من تطبيق ProgForge" loading="lazy">
+          </a>
+        </div>
+      </article>
+
+      <article class="project" id="win11forge">
+        <div class="project-main">
+          <img
+            class="app-icon"
+            src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/ic_win11forge.jpg"
+            alt="أيقونة تطبيق Win11Forge لنظام Android"
+            data-i18n-alt="win11forgeIconAlt"
+            width="88"
+            height="88"
+          >
+
+          <div>
+            <div class="project-heading">
+              <h2>
+                <span class="app-name">Win11Forge</span>
+                <span class="app-role" data-i18n="win11forgeRole">محاكي سطح مكتب ويندوز 11 للأندرويد</span>
+              </h2>
+              <span class="project-version" data-i18n="win11forgeVersion">الإصدار 1.0 · Android</span>
+            </div>
+
+            <p class="project-description" data-i18n="win11forgeDescription">
+              Win11Forge يحوّل شاشة هاتفك إلى سطح مكتب بستايل ويندوز 11، مبني بـ Jetpack Compose وMaterial3. نوافذ قابلة للسحب وشريط مهام وقائمة ابدأ، ومعها مستكشف ملفات ومشغّل وسائط وعارض PDF ومحرر نصوص، لتجربة سطح مكتب مألوفة على Android.
+            </p>
+
+            <div class="project-actions">
+              <a
+                class="download-link"
+                href="https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0v/Win11Forge-v1.0.apk"
+                download
+                data-i18n="downloadButton"
+              >تنزيل APK</a>
+
+              <a
+                class="plain-link"
+                href="https://github.com/ShueibHub/ShueibHub-Forge"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="repoLink"
+              >عرض المستودع</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-list">
+          <div class="feature">
+            <h3 data-i18n="win11forgeFeature1Title">سطح مكتب مألوف</h3>
+            <p data-i18n="win11forgeFeature1Text">نوافذ وشريط مهام وقائمة ابدأ وبحث ومركز إجراءات.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="win11forgeFeature2Title">مستكشف الملفات</h3>
+            <p data-i18n="win11forgeFeature2Text">تصفح الملفات وافتح أرشيفات ZIP ونفّذ عمليات الملفات الشائعة.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="win11forgeFeature3Title">تطبيقات مدمجة</h3>
+            <p data-i18n="win11forgeFeature3Text">مشغّل وسائط وعارض PDF ومحرر نصوص ومدير مهام وآلة حاسبة.</p>
+          </div>
+        </div>
+
+        <h3 class="screenshots-title" data-i18n="screenshotsTitle">صور من التطبيق</h3>
+
+        <div class="screenshots win11forge-screenshots">
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv1.webp" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv1.webp" alt="لقطة شاشة 1 من تطبيق Win11Forge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv2.webp" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv2.webp" alt="لقطة شاشة 2 من تطبيق Win11Forge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv3.webp" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv3.webp" alt="لقطة شاشة 3 من تطبيق Win11Forge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv4.webp" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv4.webp" alt="لقطة شاشة 4 من تطبيق Win11Forge" loading="lazy">
+          </a>
+        </div>
+      </article>
+
+      <section class="faq">
+        <h2 class="faq-title" data-i18n="faqTitle">الأسئلة الشائعة</h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq1Q">هل تجمع تطبيقات ShueibHub | Forge بيانات أو تحتاج إلى صلاحيات غير ضرورية؟</summary>
+            <p data-i18n="faq1A">يعالج KeyForge كل شيء محليًا على جهازك دون صلاحية إنترنت، ولا تسجّل لوحة ProgForge ما تكتبه ولا تحفظه. وتجد سياسة الخصوصية الخاصة بكل تطبيق في صفحة «حول».</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">هل يعمل تطبيق KeyForge دون اتصال بالإنترنت؟</summary>
+            <p data-i18n="faq2A">نعم، يدير KeyForge ملفات Keystore ويوقّع APK ويفحص الشهادات محليًا على هاتفك دون الحاجة إلى الاتصال بالإنترنت.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">هل تدعم لوحة مفاتيح ProgForge التخطيطات المخصصة؟</summary>
+            <p data-i18n="faq3A">نعم، تتيح ميزة ForgeFlex التحكم بعرض الكيبورد وارتفاعه وتحريكه كنافذة عائمة، كما يمكنك إضافة الأزرار وحذفها وترتيبها وحفظ تخطيطاتك المخصصة.</p>
+          </details>
+        </div>
+      </section>
+    </section>
+
+    <section class="page" id="page-about" data-page="about">
+      <h1 class="page-title" data-i18n="aboutTitle">حول ShueibHub | Forge</h1>
+
+      <p class="about-intro" data-i18n="aboutText">
+        أنا مطوّر مستقل، وأستخدم اسم ShueibHub | Forge لمشاركة تطبيقاتي ومشاريعي. من هنا يمكنك التواصل معي أو زيارة حساباتي ومستودعاتي.
+      </p>
+
+      <div class="link-list">
+        <a class="link-row" href="mailto:shueibhub@proton.me">
+          <span class="link-left">
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+
+            <span>
+              <span class="link-name" data-i18n="emailLabel">البريد الإلكتروني</span>
+              <span class="link-description">shueibhub@proton.me</span>
+            </span>
+          </span>
+
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-row" href="https://www.youtube.com/@ShueibHub" target="_blank" rel="noopener noreferrer">
+          <span class="link-left">
+            <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/>
+            </svg>
+
+            <span>
+              <span class="link-name" data-i18n="youtubeLabel">قناة يوتيوب</span>
+              <span class="link-description">youtube.com/@ShueibHub</span>
+            </span>
+          </span>
+
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-row" href="https://github.com/ShueibHub/ShueibHub-Forge" target="_blank" rel="noopener noreferrer">
+          <span class="link-left">
+            <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.51 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.95 0 0 .95-.3 3.06 1.15a10.6 10.6 0 0 1 5.57 0c2.12-1.44 3.06-1.15 3.06-1.15.61 1.53.23 2.67.11 2.95.72.78 1.16 1.78 1.16 3 0 4.28-2.61 5.22-5.1 5.5.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
+            </svg>
+
+            <span>
+              <span class="link-name" data-i18n="githubLabel">مستودع GitHub</span>
+              <span class="link-description">github.com/ShueibHub/ShueibHub-Forge</span>
+            </span>
+          </span>
+
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-row" href="https://keyforge.shueibhub.workers.dev/KeyForge-Privacy_Policy" target="_blank" rel="noopener noreferrer">
+          <span class="link-left">
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3 4.5 6v5.5c0 4.4 3.2 7.8 7.5 9.5 4.3-1.7 7.5-5.1 7.5-9.5V6L12 3Z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+
+            <span>
+              <span class="link-name" data-i18n="privacyLabel">سياسة خصوصية KeyForge</span>
+              <span class="link-description" data-i18n="privacyDescription">سياسة الخصوصية الخاصة بالتطبيق</span>
+            </span>
+          </span>
+
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-row" href="https://shueibhub.github.io/privacy-policy-/progforge.html" target="_blank" rel="noopener noreferrer">
+          <span class="link-left">
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3 4.5 6v5.5c0 4.4 3.2 7.8 7.5 9.5 4.3-1.7 7.5-5.1 7.5-9.5V6L12 3Z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+
+            <span>
+              <span class="link-name" data-i18n="progforgePrivacyLabel">سياسة خصوصية ProgForge</span>
+              <span class="link-description" data-i18n="privacyDescription">سياسة الخصوصية الخاصة بالتطبيق</span>
+            </span>
+          </span>
+
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="link-row" href="https://shueibhub.github.io/privacy-policy-/win11forge.html" target="_blank" rel="noopener noreferrer">
+          <span class="link-left">
+            <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3 4.5 6v5.5c0 4.4 3.2 7.8 7.5 9.5 4.3-1.7 7.5-5.1 7.5-9.5V6L12 3Z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+
+            <span>
+              <span class="link-name" data-i18n="win11PrivacyLabel">سياسة خصوصية Win11Forge</span>
+              <span class="link-description" data-i18n="privacyDescription">سياسة الخصوصية الخاصة بالتطبيق</span>
+            </span>
+          </span>
+
+          <span class="link-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span class="footer-name">ShueibHub | Forge</span>
+      <span data-i18n="copyright">© 2026 ShueibHub | Forge</span>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="التنقل الرئيسي" data-i18n-aria="mainNav">
+    <div class="bottom-nav-inner">
+      <button class="tab active" type="button" data-tab="home" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z"/>
+        </svg>
+        <span data-i18n="navHome">الرئيسية</span>
+      </button>
+
+      <button class="tab" type="button" data-tab="projects">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="3" width="16" height="18" rx="2"/>
+          <path d="M8 7h8M8 11h8M8 15h5"/>
+        </svg>
+        <span data-i18n="navProjects">المشاريع</span>
+      </button>
+
+      <button class="tab" type="button" data-tab="about">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M4 21a8 8 0 0 1 16 0"/>
+        </svg>
+        <span data-i18n="navAbout">حول</span>
+      </button>
+    </div>
+  </nav>
+
+  <dialog class="lightbox" id="lightbox">
+    <div class="lightbox-bar">
+      <span class="lightbox-count" id="lightbox-count"></span>
+      <button class="lightbox-btn" id="lightbox-close" type="button" aria-label="إغلاق" data-i18n-aria="close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img id="lightbox-image" alt="">
+    </div>
+    <div class="lightbox-controls">
+      <button class="lightbox-btn" id="lightbox-prev" type="button" aria-label="السابق" data-i18n-aria="previous">
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      </button>
+      <button class="lightbox-btn" id="lightbox-next" type="button" aria-label="التالي" data-i18n-aria="next">
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </dialog>
+
+  <script>
+    const translations = {
+      ar: {
+        homeTitle: 'نبذة عن ShueibHub | Forge',
+        homeText: 'ShueibHub | Forge هو الاسم الذي أستخدمه كمطوّر مستقل لمشاركة تطبيقاتي ومشاريعي. أعمل على تطوير تطبيقات وأدوات رقمية، وأنشر هنا معلوماتها وروابطها وتحديثاتها.',
+        homeNote: 'هذا الموقع هو المكان الذي أجمع فيه مشاريعي وروابطها.',
+
+        projectsTitle: 'المشاريع',
+        projectsSubtitle: 'التطبيقات التي أعمل عليها.',
+        downloadsLabel: 'إجمالي تنزيلات تطبيقاتي على جميع المنصات',
+
+        keyforgeRole: 'أداة توقيع APK وإدارة Keystore للأندرويد',
+        keyforgeVersion: 'الإصدار 2.0 · Android',
+        keyforgeDescription: 'KeyForge أداة متكاملة على Android لإدارة ملفات Keystore وتوقيع تطبيقات APK. أنشئ مفاتيحك أو استوردها، ووقّع ملفات APK بنظم التوقيع V1 وV2 وV3، وافحص التوقيعات والشهادات، واحفظ نسخًا احتياطية مشفّرة. كل شيء يُعالَج محليًا على جهازك دون إنترنت.',
+
+        keyforgeFeature1Title: 'إدارة ملفات Keystore',
+        keyforgeFeature1Text: 'إنشاء ملفات JKS وPKCS12 واستيرادها وعرض بياناتها وتصديرها.',
+        keyforgeFeature2Title: 'توقيع والتحقق',
+        keyforgeFeature2Text: 'توقيع APK بنظم V1 وV2 وV3، والتحقق من التوقيع والشهادة وبصماتها.',
+        keyforgeFeature3Title: 'خصوصية كاملة',
+        keyforgeFeature3Text: 'نسخ احتياطية مشفّرة بـ AES-GCM، ومعالجة محلية دون صلاحية إنترنت.',
+
+        progforgeRole: 'لوحة مفاتيح للمبرمجين والمطورين على أندرويد',
+        progforgeVersion: 'الإصدار 1.0 · Android',
+        progforgeDescription: 'ProgForge لوحة مفاتيح للمطورين على Android، تضع الرموز البرمجية ومفاتيح Tab وEsc وأسهم المؤشر في متناول يدك. خصّص أزرارك واحفظ تخطيطاتك، وغيّر حجم الكيبورد بحرية مع ForgeFlex، وهي لا تعرف ما تكتبه ولا تحفظه.',
+
+        progforgeFeature1Title: 'مصممة للكود',
+        progforgeFeature1Text: 'رموز برمجية سريعة، وإغلاق تلقائي للأقواس وعلامات الاقتباس، وضغطة مطوّلة لرموز إضافية.',
+        progforgeFeature2Title: 'تخطيطك الخاص',
+        progforgeFeature2Text: 'أضف الأزرار واحذفها وغيّر حجمها ورتّبها بالسحب، ثم احفظ تخطيطاتك.',
+        progforgeFeature3Title: 'ForgeFlex',
+        progforgeFeature3Text: 'تحكّم بعرض الكيبورد وارتفاعه، وحرّكه كنافذة عائمة، وحرّك المؤشر بالسحب.',
+
+        win11forgeRole: 'محاكي سطح مكتب ويندوز 11 للأندرويد',
+        win11forgeVersion: 'الإصدار 1.0 · Android',
+        win11forgeDescription: 'Win11Forge يحوّل شاشة هاتفك إلى سطح مكتب بستايل ويندوز 11، مبني بـ Jetpack Compose وMaterial3. نوافذ قابلة للسحب وشريط مهام وقائمة ابدأ، ومعها مستكشف ملفات ومشغّل وسائط وعارض PDF ومحرر نصوص، لتجربة سطح مكتب مألوفة على Android.',
+
+        win11forgeFeature1Title: 'سطح مكتب مألوف',
+        win11forgeFeature1Text: 'نوافذ وشريط مهام وقائمة ابدأ وبحث ومركز إجراءات.',
+        win11forgeFeature2Title: 'مستكشف الملفات',
+        win11forgeFeature2Text: 'تصفح الملفات وافتح أرشيفات ZIP ونفّذ عمليات الملفات الشائعة.',
+        win11forgeFeature3Title: 'تطبيقات مدمجة',
+        win11forgeFeature3Text: 'مشغّل وسائط وعارض PDF ومحرر نصوص ومدير مهام وآلة حاسبة.',
+
+        win11forgeKind: 'سطح مكتب',
+        win11forgeIconAlt: 'أيقونة تطبيق Win11Forge لنظام Android',
+        win11PrivacyLabel: 'سياسة خصوصية Win11Forge',
+
+        downloadButton: 'تنزيل APK',
+        repoLink: 'عرض المستودع',
+        screenshotsTitle: 'صور من التطبيق',
+
+        faqTitle: 'الأسئلة الشائعة',
+        faq1Q: 'هل تجمع تطبيقات ShueibHub | Forge بيانات أو تحتاج إلى صلاحيات غير ضرورية؟',
+        faq1A: 'يعالج KeyForge كل شيء محليًا على جهازك دون صلاحية إنترنت، ولا تسجّل لوحة ProgForge ما تكتبه ولا تحفظه. وتجد سياسة الخصوصية الخاصة بكل تطبيق في صفحة «حول».',
+        faq2Q: 'هل يعمل تطبيق KeyForge دون اتصال بالإنترنت؟',
+        faq2A: 'نعم، يدير KeyForge ملفات Keystore ويوقّع APK ويفحص الشهادات محليًا على هاتفك دون الحاجة إلى الاتصال بالإنترنت.',
+        faq3Q: 'هل تدعم لوحة مفاتيح ProgForge التخطيطات المخصصة؟',
+        faq3A: 'نعم، تتيح ميزة ForgeFlex التحكم بعرض الكيبورد وارتفاعه وتحريكه كنافذة عائمة، كما يمكنك إضافة الأزرار وحذفها وترتيبها وحفظ تخطيطاتك المخصصة.',
+
+        aboutTitle: 'حول ShueibHub | Forge',
+        aboutText: 'أنا مطوّر مستقل، وأستخدم اسم ShueibHub | Forge لمشاركة تطبيقاتي ومشاريعي. من هنا يمكنك التواصل معي أو زيارة حساباتي ومستودعاتي.',
+
+        emailLabel: 'البريد الإلكتروني',
+        youtubeLabel: 'قناة يوتيوب',
+        githubLabel: 'مستودع GitHub',
+        privacyLabel: 'سياسة خصوصية KeyForge',
+        progforgePrivacyLabel: 'سياسة خصوصية ProgForge',
+        privacyDescription: 'سياسة الخصوصية الخاصة بالتطبيق',
+
+        navHome: 'الرئيسية',
+        navProjects: 'المشاريع',
+        navAbout: 'حول',
+
+        homeProjects: 'مشاريعي',
+        viewAll: 'عرض الكل',
+        keyforgeKind: 'توقيع APK',
+        progforgeKind: 'لوحة مفاتيح',
+        shortcutsLabel: 'اختصارات المشاريع',
+        mainNav: 'التنقل الرئيسي',
+        keyforgeIconAlt: 'أيقونة تطبيق KeyForge لنظام Android',
+        progforgeIconAlt: 'أيقونة تطبيق ProgForge لنظام Android',
+        screenshotAlt: 'لقطة شاشة {n} من تطبيق {app}',
+        close: 'إغلاق',
+        previous: 'السابق',
+        next: 'التالي',
+
+        copyright: '© 2026 ShueibHub | Forge'
+      },
+
+      en: {
+        homeTitle: 'About ShueibHub | Forge',
+        homeText: 'ShueibHub | Forge is the name I use as an independent developer to share my apps and projects. I build digital applications and tools, and publish their information, links, and updates here.',
+        homeNote: 'This is where I collect my projects and their links.',
+
+        projectsTitle: 'Projects',
+        projectsSubtitle: 'Applications I am working on.',
+        downloadsLabel: 'Total downloads of my apps across all platforms',
+
+        keyforgeRole: 'APK signing and Keystore management tool for Android',
+        keyforgeVersion: 'Version 2.0 · Android',
+        keyforgeDescription: 'KeyForge is an all-in-one Android tool for managing keystores and signing APKs. Create or import keys, sign APKs with the V1, V2 and V3 schemes, inspect signatures and certificates, and keep encrypted backups. Everything is processed locally on your device, with no internet access.',
+
+        keyforgeFeature1Title: 'Keystore management',
+        keyforgeFeature1Text: 'Create JKS and PKCS12 files, import them, view their details and export them.',
+        keyforgeFeature2Title: 'Signing and verification',
+        keyforgeFeature2Text: 'Sign APKs with V1, V2 and V3, and verify the signature, certificate and fingerprints.',
+        keyforgeFeature3Title: 'Private by design',
+        keyforgeFeature3Text: 'AES-GCM encrypted backups and local processing, with no internet permission.',
+
+        progforgeRole: 'Keyboard for programmers and developers on Android',
+        progforgeVersion: 'Version 1.0 · Android',
+        progforgeDescription: 'ProgForge is a keyboard built for developers on Android, keeping code symbols, Tab, Esc and cursor keys within easy reach. Customize your keys and save your layouts, resize the keyboard freely with ForgeFlex, and rest easy knowing it never records or stores what you type.',
+
+        progforgeFeature1Title: 'Built for code',
+        progforgeFeature1Text: 'Quick code symbols, automatic closing of brackets and quotes, and long-press for extra symbols.',
+        progforgeFeature2Title: 'Your own layout',
+        progforgeFeature2Text: 'Add, delete, resize and drag keys into order, then save your layouts.',
+        progforgeFeature3Title: 'ForgeFlex',
+        progforgeFeature3Text: 'Control keyboard width and height, float it as a window, and move the cursor by swiping.',
+
+        win11forgeRole: 'Windows 11 style desktop simulator for Android',
+        win11forgeVersion: 'Version 1.0 · Android',
+        win11forgeDescription: 'Win11Forge turns your Android screen into a Windows 11 style desktop, built with Jetpack Compose and Material3. Draggable windows, a taskbar and a Start menu, together with a file explorer, media player, PDF viewer and text editor, for a familiar desktop experience on Android.',
+
+        win11forgeFeature1Title: 'A familiar desktop',
+        win11forgeFeature1Text: 'Windows, taskbar, Start menu, search and Action Center.',
+        win11forgeFeature2Title: 'File Explorer',
+        win11forgeFeature2Text: 'Browse files, open ZIP archives and run common file operations.',
+        win11forgeFeature3Title: 'Built-in apps',
+        win11forgeFeature3Text: 'Media player, PDF viewer, text editor, Task Manager and Calculator.',
+
+        win11forgeKind: 'Desktop UI',
+        win11forgeIconAlt: 'Win11Forge Android app icon',
+        win11PrivacyLabel: 'Win11Forge Privacy Policy',
+
+        downloadButton: 'Download APK',
+        repoLink: 'View repository',
+        screenshotsTitle: 'App screenshots',
+
+        faqTitle: 'Frequently asked questions',
+        faq1Q: 'Do ShueibHub | Forge apps collect data or need unnecessary permissions?',
+        faq1A: 'KeyForge processes everything locally on your device with no internet permission, and ProgForge never records or stores what you type. Each app has its own privacy policy, linked on the About page.',
+        faq2Q: 'Does KeyForge work without an internet connection?',
+        faq2A: 'Yes. KeyForge manages keystores, signs APKs and inspects certificates locally on your phone, with no internet connection needed.',
+        faq3Q: 'Does the ProgForge keyboard support custom layouts?',
+        faq3A: 'Yes. ForgeFlex lets you control the keyboard width and height and float it as a window, and you can add, delete and reorder keys and save your own layouts.',
+
+        aboutTitle: 'About ShueibHub | Forge',
+        aboutText: 'I am an independent developer, and I use the name ShueibHub | Forge to share my apps and projects. You can contact me or visit my accounts and repositories here.',
+
+        emailLabel: 'Email',
+        youtubeLabel: 'YouTube channel',
+        githubLabel: 'GitHub repository',
+        privacyLabel: 'KeyForge Privacy Policy',
+        progforgePrivacyLabel: 'ProgForge Privacy Policy',
+        privacyDescription: 'Privacy policy for the app',
+
+        navHome: 'Home',
+        navProjects: 'Projects',
+        navAbout: 'About',
+
+        homeProjects: 'My projects',
+        viewAll: 'View all',
+        keyforgeKind: 'APK signing',
+        progforgeKind: 'Code keyboard',
+        shortcutsLabel: 'Project shortcuts',
+        mainNav: 'Main navigation',
+        keyforgeIconAlt: 'KeyForge Android app icon',
+        progforgeIconAlt: 'ProgForge Android app icon',
+        screenshotAlt: '{app} app screenshot {n}',
+        close: 'Close',
+        previous: 'Previous',
+        next: 'Next',
+
+        copyright: '© 2026 ShueibHub | Forge'
+      }
+    };
+
+    const languageButton = document.getElementById('language-toggle');
+    const projectIds = ['keyforge', 'progforge', 'win11forge'];
+    const stickyShortcuts = document.querySelector('.shortcuts-sticky');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let language = 'ar';
+    let lockedProject = null;
+
+    function readLanguage() {
+      try {
+        return localStorage.getItem('language');
+      } catch (error) {
+        return null;
+      }
+    }
+
+    function saveLanguage(value) {
+      try {
+        localStorage.setItem('language', value);
+      } catch (error) {
+        return;
+      }
+    }
+
+    function setLanguage(nextLanguage) {
+      language = nextLanguage;
+
+      const isArabic = language === 'ar';
+      const dictionary = translations[language];
+
+      document.documentElement.lang = language;
+      document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+
+      [
+        ['data-i18n', (element, value) => { element.textContent = value; }],
+        ['data-i18n-aria', (element, value) => { element.setAttribute('aria-label', value); }],
+        ['data-i18n-alt', (element, value) => { element.alt = value; }]
+      ].forEach(([attribute, apply]) => {
+        document.querySelectorAll('[' + attribute + ']').forEach((element) => {
+          const key = element.getAttribute(attribute);
+
+          if (Object.prototype.hasOwnProperty.call(dictionary, key)) {
+            apply(element, dictionary[key]);
+          }
+        });
+      });
+
+      document.querySelectorAll('.project').forEach((project) => {
+        const app = project.querySelector('.app-name').textContent;
+
+        project.querySelectorAll('.screenshot img').forEach((image, index) => {
+          image.alt = dictionary.screenshotAlt.replace('{app}', app).replace('{n}', index + 1);
+        });
+      });
+
+      languageButton.textContent = isArabic ? 'English' : 'العربية';
+      languageButton.setAttribute('aria-label', isArabic ? 'Switch to English' : 'التبديل إلى العربية');
+
+      document.title = isArabic
+        ? 'ShueibHub | Forge – مطوّر مستقل وتطبيقات Android'
+        : 'ShueibHub | Forge – Independent Developer & Android Apps';
+    }
+
+    function markShortcut(id) {
+      stickyShortcuts.querySelectorAll('[data-jump]').forEach((link) => {
+        const active = link.dataset.jump === id;
+
+        link.classList.toggle('active', active);
+
+        if (active) {
+          link.setAttribute('aria-current', 'true');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    function updateShortcuts() {
+      if (!document.getElementById('page-projects').classList.contains('active')) {
+        return;
+      }
+
+      if (lockedProject) {
+        markShortcut(lockedProject);
+        return;
+      }
+
+      const limit = stickyShortcuts.offsetHeight + window.innerHeight * 0.3;
+      const atBottom = window.scrollY > 0 &&
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+      let current = projectIds[0];
+
+      projectIds.forEach((id) => {
+        if (document.getElementById(id).getBoundingClientRect().top <= limit) {
+          current = id;
+        }
+      });
+
+      markShortcut(atBottom ? projectIds[projectIds.length - 1] : current);
+    }
+
+    function showPage(target) {
+      const isProject = projectIds.includes(target);
+      const allowed = ['home', 'projects', 'about'];
+      const page = isProject ? 'projects' : (allowed.includes(target) ? target : 'home');
+      const hash = '#' + (isProject ? target : page);
+      const wasActive = document.getElementById('page-' + page).classList.contains('active');
+
+      document.querySelectorAll('[data-page]').forEach((section) => {
+        section.classList.toggle('active', section.dataset.page === page);
+      });
+
+      document.querySelectorAll('[data-tab]').forEach((button) => {
+        const active = button.dataset.tab === page;
+
+        button.classList.toggle('active', active);
+
+        if (active) {
+          button.setAttribute('aria-current', 'page');
+        } else {
+          button.removeAttribute('aria-current');
+        }
+      });
+
+      if (location.hash !== hash) {
+        history.replaceState(null, '', hash);
+      }
+
+      lockedProject = isProject ? target : null;
+
+      if (!isProject || !wasActive) {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      if (isProject) {
+        requestAnimationFrame(() => {
+          document.getElementById(target).scrollIntoView({
+            behavior: reducedMotion.matches ? 'instant' : 'smooth',
+            block: 'start'
+          });
+        });
+      }
+
+      updateShortcuts();
+    }
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightbox-image');
+    const lightboxCount = document.getElementById('lightbox-count');
+    let gallery = [];
+    let galleryIndex = 0;
+    let touchStart = null;
+
+    function showShot(index) {
+      galleryIndex = (index + gallery.length) % gallery.length;
+
+      const image = gallery[galleryIndex].querySelector('img');
+
+      lightboxImage.src = gallery[galleryIndex].href;
+      lightboxImage.alt = image.alt;
+      lightboxCount.textContent = (galleryIndex + 1) + ' / ' + gallery.length;
+    }
+
+    document.querySelectorAll('.screenshots').forEach((group) => {
+      const shots = Array.from(group.querySelectorAll('.screenshot'));
+
+      shots.forEach((shot, index) => {
+        shot.addEventListener('click', (event) => {
+          if (typeof lightbox.showModal !== 'function' || event.ctrlKey || event.metaKey) {
+            return;
+          }
+
+          event.preventDefault();
+          gallery = shots;
+          showShot(index);
+          lightbox.showModal();
+        });
+      });
+    });
+
+    document.getElementById('lightbox-close').addEventListener('click', () => lightbox.close());
+    document.getElementById('lightbox-prev').addEventListener('click', () => showShot(galleryIndex - 1));
+    document.getElementById('lightbox-next').addEventListener('click', () => showShot(galleryIndex + 1));
+
+    lightbox.addEventListener('keydown', (event) => {
+      if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') {
+        return;
+      }
+
+      const forwardKey = language === 'ar' ? 'ArrowLeft' : 'ArrowRight';
+
+      showShot(galleryIndex + (event.key === forwardKey ? 1 : -1));
+    });
+
+    const stage = document.getElementById('lightbox-stage');
+
+    stage.addEventListener('touchstart', (event) => {
+      touchStart = event.touches.length === 1 ? event.touches[0].clientX : null;
+    }, { passive: true });
+
+    stage.addEventListener('touchend', (event) => {
+      if (touchStart === null) {
+        return;
+      }
+
+      const distance = event.changedTouches[0].clientX - touchStart;
+
+      touchStart = null;
+
+      if (Math.abs(distance) < 50) {
+        return;
+      }
+
+      const forward = language === 'ar' ? distance > 0 : distance < 0;
+
+      showShot(galleryIndex + (forward ? 1 : -1));
+    }, { passive: true });
+
+    languageButton.addEventListener('click', () => {
+      setLanguage(language === 'ar' ? 'en' : 'ar');
+      saveLanguage(language);
+      updateShortcuts();
+    });
+
+    document.querySelectorAll('[data-tab]').forEach((button) => {
+      button.addEventListener('click', () => {
+        showPage(button.dataset.tab);
+      });
+    });
+
+    document.querySelectorAll('[data-jump]').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+        showPage(link.dataset.jump);
+      });
+    });
+
+    ['wheel', 'touchstart'].forEach((type) => {
+      window.addEventListener(type, (event) => {
+        if (!event.target.closest || !event.target.closest('.shortcuts')) {
+          lockedProject = null;
+        }
+      }, { passive: true });
+    });
+
+    window.addEventListener('scroll', updateShortcuts, { passive: true });
+
+    window.addEventListener('hashchange', () => {
+      showPage(location.hash.slice(1));
+    });
+
+    const downloadsUrl = 'https://raw.githubusercontent.com/ShueibHub/ShueibHub-Forge/main/downloads.json';
+    const downloadsKey = 'downloadsCache';
+    const dayMs = 24 * 60 * 60 * 1000;
+    const retryMs = 60 * 60 * 1000;
+    const downloadsStat = document.getElementById('downloads-stat');
+    const downloadsValue = document.getElementById('downloads-value');
+    const numberFormat = new Intl.NumberFormat('en-US');
+    let downloadsTimer = null;
+
+    function readDownloadsCache() {
+      try {
+        const cached = JSON.parse(localStorage.getItem(downloadsKey));
+
+        if (cached && Number.isFinite(cached.value) && Number.isFinite(cached.time)) {
+          return cached;
+        }
+      } catch (error) {
+        return null;
+      }
+
+      return null;
+    }
+
+    function saveDownloadsCache(value) {
+      try {
+        localStorage.setItem(downloadsKey, JSON.stringify({ value, time: Date.now() }));
+      } catch (error) {
+        return;
+      }
+    }
+
+    function showDownloads(value) {
+      downloadsValue.textContent = numberFormat.format(value);
+      downloadsStat.hidden = false;
+    }
+
+    async function fetchDownloads() {
+      try {
+        const response = await fetch(downloadsUrl, { cache: 'no-store' });
+
+        if (!response.ok) {
+          return;
+        }
+
+        const data = await response.json();
+        const value = Number(data.downloads);
+
+        if (Number.isFinite(value) && value >= 0) {
+          showDownloads(value);
+          saveDownloadsCache(value);
+        }
+      } catch (error) {
+        return;
+      }
+    }
+
+    async function syncDownloads() {
+      clearTimeout(downloadsTimer);
+
+      const cached = readDownloadsCache();
+
+      if (cached) {
+        showDownloads(cached.value);
+      }
+
+      if (!cached || Date.now() - cached.time >= dayMs) {
+        await fetchDownloads();
+      }
+
+      const latest = readDownloadsCache();
+      const age = latest ? Date.now() - latest.time : dayMs;
+
+      downloadsTimer = setTimeout(syncDownloads, age < dayMs ? dayMs - age : retryMs);
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') {
+        syncDownloads();
+      }
+    });
+
+    setLanguage(readLanguage() === 'en' ? 'en' : 'ar');
+    showPage(location.hash.slice(1) || 'home');
+    syncDownloads();
+  </script>
+</body>
+</html>
