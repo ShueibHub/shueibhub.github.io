@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="author" content="ShueibHub">
+  <meta name="description" content="KeyForge تطبيق أندرويد مجاني لإنشاء ملفات Keystore بصيغتي JKS وPKCS12 وتوقيع ملفات APK بنظم V1 وV2 وV3 والتحقق من التوقيعات والشهادات وتصدير تقارير PDF ونسخ احتياطي مشفّر بـ AES-GCM، يعمل دون إنترنت.">
+  <meta name="keywords" content="توقيع APK، إدارة Keystore، إنشاء Keystore، JKS وPKCS12، توقيع V1 وV2 وV3، توقيع APK من الجوال، التحقق من شهادة APK، بصمة الشهادة SHA-256، نسخ احتياطي مشفّر، تقرير APK PDF، apksigner للأندرويد، أدوات المطورين، APK signing، Keystore manager، Keystore generator، JKS and PKCS12، V1 V2 V3 signature، sign APK on Android، verify APK certificate، certificate SHA-256 fingerprint، encrypted backup، APK report PDF، apksigner for Android، developer tools، KeyForge">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://shueibhub.github.io/keyforge/">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ShueibHub">
+  <meta property="og:locale" content="ar_IQ">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://shueibhub.github.io/keyforge/">
+  <meta property="og:title" content="KeyForge – توقيع APK وإدارة Keystore على أندرويد | ShueibHub">
+  <meta property="og:description" content="KeyForge تطبيق أندرويد مجاني لإنشاء ملفات Keystore بصيغتي JKS وPKCS12 وتوقيع ملفات APK بنظم V1 وV2 وV3 والتحقق من التوقيعات والشهادات وتصدير تقارير PDF ونسخ احتياطي مشفّر بـ AES-GCM، يعمل دون إنترنت.">
+  <meta property="og:image" content="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/ic_keyforge.jpg">
+  <meta property="og:image:alt" content="أيقونة تطبيق KeyForge لنظام Android">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://shueibhub.github.io/keyforge/">
+  <meta name="twitter:title" content="KeyForge – APK Signer and Keystore Manager for Android | ShueibHub">
+  <meta name="twitter:description" content="KeyForge is a free Android app to create JKS and PKCS12 keystores, sign APKs with V1, V2 and V3, verify signatures and certificates, export PDF reports and keep AES-GCM encrypted backups, fully offline.">
+  <meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/ic_keyforge.jpg">
+  <title>KeyForge – توقيع APK وإدارة Keystore على أندرويد | ShueibHub</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://shueibhub.github.io/#website",
+      "url": "https://shueibhub.github.io/",
+      "name": "ShueibHub",
+      "description": "الموقع الشخصي لـ ShueibHub، مطوّر مستقل يشارك تطبيقات Android وأدواته البرمجية.",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://shueibhub.github.io/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://shueibhub.github.io/#person",
+      "name": "ShueibHub",
+      "url": "https://shueibhub.github.io/",
+      "image": "https://cdn.jsdelivr.net/gh/ShueibHub/ShueibHub-Forge@main/Shueibhub.webp",
+      "jobTitle": "Independent Android Developer",
+      "email": "mailto:shueibhub@proton.me",
+      "sameAs": [
+        "https://www.youtube.com/@ShueibHub",
+        "https://github.com/ShueibHub/ShueibHub-Forge"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://shueibhub.github.io/keyforge/#app",
+      "name": "KeyForge",
+      "url": "https://shueibhub.github.io/keyforge/",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Android 8.0+",
+      "softwareVersion": "2.0",
+      "description": "KeyForge تطبيق أندرويد مجاني لإنشاء ملفات Keystore بصيغتي JKS وPKCS12 وتوقيع ملفات APK بنظم V1 وV2 وV3 والتحقق من التوقيعات والشهادات وتصدير تقارير PDF ونسخ احتياطي مشفّر بـ AES-GCM، يعمل دون إنترنت.",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/ic_keyforge.jpg",
+      "screenshot": [
+        "https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv1.jpg",
+        "https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv2.jpg",
+        "https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv3.jpg"
+      ],
+      "downloadUrl": "https://github.com/ShueibHub/KeyForge/releases/download/v2.0/KeyForge-v2.0.apk",
+      "keywords": "توقيع APK, إدارة Keystore, إنشاء Keystore, JKS وPKCS12, توقيع V1 وV2 وV3, توقيع APK من الجوال, التحقق من شهادة APK, بصمة الشهادة SHA-256, نسخ احتياطي مشفّر, تقرير APK PDF, apksigner للأندرويد, أدوات المطورين, APK signing, Keystore manager, Keystore generator, JKS and PKCS12, V1 V2 V3 signature, sign APK on Android, verify APK certificate, certificate SHA-256 fingerprint, encrypted backup, APK report PDF, apksigner for Android, developer tools",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@id": "https://shueibhub.github.io/#person"
+      },
+      "isPartOf": {
+        "@id": "https://shueibhub.github.io/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://shueibhub.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المشاريع",
+          "item": "https://shueibhub.github.io/projects/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "KeyForge",
+          "item": "https://shueibhub.github.io/keyforge/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://shueibhub.github.io/keyforge/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل يعمل KeyForge دون اتصال بالإنترنت؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، يدير KeyForge ملفات Keystore ويوقّع APK ويفحص الشهادات محليًا على هاتفك، ولا يطلب صلاحية الإنترنت أصلًا."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما أنظمة التوقيع التي يدعمها KeyForge؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يدعم V1 وV2 وV3. يُنصح بإبقاء V2 أو V3 مفعّلًا للتوافق مع أندرويد الحديث، ويمكنك تغيير الأنظمة في كل مرة تفتح فيها أداة التوقيع."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف تُحفظ النسخ الاحتياطية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "تُشفَّر النسخ الاحتياطية بـ AES-GCM بمفتاح مشتق من كلمة مرور تختارها، وعند الاستعادة تُدمج البيانات دون استبدال الموجود. احتفظ بكلمة المرور لأن استعادة النسخة تعتمد عليها."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما الإصدار الأخير وما متطلبات التشغيل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "الإصدار الحالي 2.0، ويعمل على أندرويد 8.0 وما فوق، وهو مجاني."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/" aria-label="ShueibHub" data-i18n-aria="brandAria">
+        <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ShueibHub-Forge@main/Shueibhub.webp" alt="شعار ShueibHub" width="40" height="40">
+        <span class="brand-name">ShueibHub</span>
+      </a>
+      <button class="language-btn" id="language-toggle" type="button" aria-label="Switch to English">English</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page" id="page-keyforge">
+      <nav aria-label="مسار التنقل" data-i18n-aria="crumbsLabel"><ol class="crumbs"><li><a href="/" data-i18n="crumbHome">الرئيسية</a></li><li><a href="/projects/" data-i18n="crumbProjects">المشاريع</a></li><li><span aria-current="page" data-i18n="crumbApp">KeyForge</span></li></ol></nav>
+
+      <article class="project">
+        <div class="project-main">
+          <img
+            class="app-icon"
+            src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/ic_keyforge.jpg"
+            alt="أيقونة تطبيق KeyForge لنظام Android"
+            data-i18n-alt="keyforgeIconAlt"
+            width="92"
+            height="92"
+            fetchpriority="high"
+          >
+
+          <div>
+            <div class="project-heading">
+              <h1>
+                <span class="app-name">KeyForge</span>
+                <span class="app-role" data-i18n="keyforgeRole">أداة توقيع APK وإدارة Keystore للأندرويد</span>
+              </h1>
+              <span class="project-version" data-i18n="version">الإصدار 2.0 · Android</span>
+            </div>
+
+            <p class="project-description" data-i18n="aboutApp">KeyForge تطبيق أندرويد مجاني لإنشاء ملفات Keystore بصيغتي JKS وPKCS12 وتوقيع ملفات APK بنظم V1 وV2 وV3 والتحقق من التوقيعات والشهادات وتصدير تقارير PDF ونسخ احتياطي مشفّر بـ AES-GCM، يعمل دون إنترنت.</p>
+
+            <div class="project-actions">
+              <a class="download-link" href="https://github.com/ShueibHub/KeyForge/releases/download/v2.0/KeyForge-v2.0.apk" download data-i18n="downloadButton">تنزيل APK</a>
+              <a class="plain-link" href="https://github.com/ShueibHub/KeyForge" target="_blank" rel="noopener noreferrer" data-i18n="repoLink">عرض المستودع</a>
+              <a class="plain-link" href="https://keyforge.shueibhub.workers.dev/KeyForge-Privacy_Policy" target="_blank" rel="noopener noreferrer" data-i18n="privacyLink">سياسة الخصوصية</a>
+            </div>
+          </div>
+        </div>
+
+        <dl class="facts">
+          <div class="fact"><dt class="fact-label" data-i18n="factVersion">الإصدار</dt><dd class="fact-value">2.0</dd></div>
+          <div class="fact"><dt class="fact-label" data-i18n="factPlatform">المنصة</dt><dd class="fact-value" data-i18n="factAndroid">أندرويد 8.0+</dd></div>
+          <div class="fact"><dt class="fact-label" data-i18n="factPrice">السعر</dt><dd class="fact-value" data-i18n="factFree">مجاني</dd></div>
+          <div class="fact"><dt class="fact-label" data-i18n="factFeature">الميزة</dt><dd class="fact-value" data-i18n="factExtra">بدون إنترنت</dd></div>
+        </dl>
+
+        <section class="block" aria-labelledby="features-title">
+          <h2 class="block-title" id="features-title" data-i18n="featuresTitle">المميزات</h2>
+          <div class="feature-list six">
+          <div class="feature">
+            <h3 data-i18n="f1Title">إدارة ملفات Keystore</h3>
+            <p data-i18n="f1Text">إنشاء ملفات JKS وPKCS12 واستيرادها وعرض بياناتها وتصديرها.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="f2Title">توقيع APK</h3>
+            <p data-i18n="f2Text">وقّع بنظم V1 وV2 وV3، وحدّد الأنظمة المفعّلة افتراضيًا من الإعدادات.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="f3Title">فحص التوقيعات والشهادات</h3>
+            <p data-i18n="f3Text">تحقق من توقيع أي APK وشهادته وبصماتها قبل نشره أو تثبيته.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="f4Title">تقارير قابلة للتصدير</h3>
+            <p data-i18n="f4Text">صدّر نتائج تحليل APK كتقرير PDF بتسمية ملفات قابلة للتخصيص.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="f5Title">نسخ احتياطية مشفّرة</h3>
+            <p data-i18n="f5Text">احفظ مفاتيحك وإعدادات التوقيع بتشفير AES-GCM بكلمة مرور تحددها أنت.</p>
+          </div>
+
+          <div class="feature">
+            <h3 data-i18n="f6Title">خصوصية كاملة</h3>
+            <p data-i18n="f6Text">لا يطلب صلاحية الإنترنت، وكل شيء يُعالَج محليًا، بواجهة عربية وإنجليزية وثيم فاتح وداكن.</p>
+          </div>
+          </div>
+        </section>
+
+        <section class="block" aria-labelledby="shots-title">
+          <h2 class="block-title" id="shots-title" data-i18n="screenshotsTitle">صور من التطبيق</h2>
+          <div class="screenshots keyforge-screenshots">
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv1.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv1.jpg" alt="لقطة شاشة 1 من تطبيق KeyForge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv2.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv2.jpg" alt="لقطة شاشة 2 من تطبيق KeyForge" loading="lazy">
+          </a>
+
+          <a class="screenshot" href="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv3.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.jsdelivr.net/gh/ShueibHub/KeyForge@main/keyforgepv3.jpg" alt="لقطة شاشة 3 من تطبيق KeyForge" loading="lazy">
+          </a>
+          </div>
+        </section>
+
+        <section class="block" aria-labelledby="kw-title">
+          <h2 class="block-title" id="kw-title" data-i18n="keywordsTitle">كلمات مفتاحية</h2>
+          <ul class="chips"><li class="chip"><span data-i18n="kw1">توقيع APK</span></li><li class="chip"><span data-i18n="kw2">إدارة Keystore</span></li><li class="chip"><span data-i18n="kw3">إنشاء Keystore</span></li><li class="chip"><span data-i18n="kw4">JKS وPKCS12</span></li><li class="chip"><span data-i18n="kw5">توقيع V1 وV2 وV3</span></li><li class="chip"><span data-i18n="kw6">توقيع APK من الجوال</span></li><li class="chip"><span data-i18n="kw7">التحقق من شهادة APK</span></li><li class="chip"><span data-i18n="kw8">بصمة الشهادة SHA-256</span></li><li class="chip"><span data-i18n="kw9">نسخ احتياطي مشفّر</span></li><li class="chip"><span data-i18n="kw10">تقرير APK PDF</span></li><li class="chip"><span data-i18n="kw11">apksigner للأندرويد</span></li><li class="chip"><span data-i18n="kw12">أدوات المطورين</span></li></ul>
+        </section>
+      </article>
+
+      <section class="faq">
+        <h2 class="faq-title" data-i18n="faqTitle">الأسئلة الشائعة</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq1Q">هل يعمل KeyForge دون اتصال بالإنترنت؟</summary>
+            <p data-i18n="faq1A">نعم، يدير KeyForge ملفات Keystore ويوقّع APK ويفحص الشهادات محليًا على هاتفك، ولا يطلب صلاحية الإنترنت أصلًا.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">ما أنظمة التوقيع التي يدعمها KeyForge؟</summary>
+            <p data-i18n="faq2A">يدعم V1 وV2 وV3. يُنصح بإبقاء V2 أو V3 مفعّلًا للتوافق مع أندرويد الحديث، ويمكنك تغيير الأنظمة في كل مرة تفتح فيها أداة التوقيع.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">كيف تُحفظ النسخ الاحتياطية؟</summary>
+            <p data-i18n="faq3A">تُشفَّر النسخ الاحتياطية بـ AES-GCM بمفتاح مشتق من كلمة مرور تختارها، وعند الاستعادة تُدمج البيانات دون استبدال الموجود. احتفظ بكلمة المرور لأن استعادة النسخة تعتمد عليها.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">ما الإصدار الأخير وما متطلبات التشغيل؟</summary>
+            <p data-i18n="faq4A">الإصدار الحالي 2.0، ويعمل على أندرويد 8.0 وما فوق، وهو مجاني.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2 class="block-title" data-i18n="otherProjects">مشاريع أخرى</h2>
+        <div class="shortcuts two">
+        <a class="shortcut" href="/progforge/">
+          <img src="https://cdn.jsdelivr.net/gh/ShueibHub/ProgForge@main/ic_progforge.jpg" alt="" width="44" height="44">
+          <span class="shortcut-text">
+            <span class="shortcut-name">ProgForge</span>
+            <span class="shortcut-kind" data-i18n="progforgeKind">لوحة مفاتيح</span>
+          </span>
+        </a>
+        <a class="shortcut" href="/win11forge/">
+          <img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/ic_win11forge.jpg" alt="" width="44" height="44">
+          <span class="shortcut-text">
+            <span class="shortcut-name">Win11Forge</span>
+            <span class="shortcut-kind" data-i18n="win11forgeKind">سطح مكتب</span>
+          </span>
+        </a>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span class="footer-name">ShueibHub</span>
+      <span data-i18n="copyright">© 2026 ShueibHub</span>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="التنقل الرئيسي" data-i18n-aria="mainNav">
+    <div class="bottom-nav-inner">
+      <a class="tab" href="/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z"/>
+        </svg>
+        <span data-i18n="navHome">الرئيسية</span>
+      </a>
+
+      <a class="tab active" href="/projects/" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/>
+        </svg>
+        <span data-i18n="navProjects">المشاريع</span>
+      </a>
+
+      <a class="tab" href="/about/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>
+        </svg>
+        <span data-i18n="navAbout">حول</span>
+      </a>
+    </div>
+  </nav>
+  <dialog class="lightbox" id="lightbox">
+    <div class="lightbox-bar">
+      <span class="lightbox-count" id="lightbox-count"></span>
+      <button class="lightbox-btn" id="lightbox-close" type="button" aria-label="إغلاق" data-i18n-aria="close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img id="lightbox-image" alt="">
+    </div>
+    <div class="lightbox-controls">
+      <button class="lightbox-btn" id="lightbox-prev" type="button" aria-label="السابق" data-i18n-aria="previous">
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      </button>
+      <button class="lightbox-btn" id="lightbox-next" type="button" aria-label="التالي" data-i18n-aria="next">
+        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </dialog>
+  <script>window.PAGE_I18N={"ar":{"pageTitle":"KeyForge – توقيع APK وإدارة Keystore على أندرويد | ShueibHub","f1Title":"إدارة ملفات Keystore","f1Text":"إنشاء ملفات JKS وPKCS12 واستيرادها وعرض بياناتها وتصديرها.","f2Title":"توقيع APK","f2Text":"وقّع بنظم V1 وV2 وV3، وحدّد الأنظمة المفعّلة افتراضيًا من الإعدادات.","f3Title":"فحص التوقيعات والشهادات","f3Text":"تحقق من توقيع أي APK وشهادته وبصماتها قبل نشره أو تثبيته.","f4Title":"تقارير قابلة للتصدير","f4Text":"صدّر نتائج تحليل APK كتقرير PDF بتسمية ملفات قابلة للتخصيص.","f5Title":"نسخ احتياطية مشفّرة","f5Text":"احفظ مفاتيحك وإعدادات التوقيع بتشفير AES-GCM بكلمة مرور تحددها أنت.","f6Title":"خصوصية كاملة","f6Text":"لا يطلب صلاحية الإنترنت، وكل شيء يُعالَج محليًا، بواجهة عربية وإنجليزية وثيم فاتح وداكن.","kw1":"توقيع APK","kw2":"إدارة Keystore","kw3":"إنشاء Keystore","kw4":"JKS وPKCS12","kw5":"توقيع V1 وV2 وV3","kw6":"توقيع APK من الجوال","kw7":"التحقق من شهادة APK","kw8":"بصمة الشهادة SHA-256","kw9":"نسخ احتياطي مشفّر","kw10":"تقرير APK PDF","kw11":"apksigner للأندرويد","kw12":"أدوات المطورين","faq1Q":"هل يعمل KeyForge دون اتصال بالإنترنت؟","faq1A":"نعم، يدير KeyForge ملفات Keystore ويوقّع APK ويفحص الشهادات محليًا على هاتفك، ولا يطلب صلاحية الإنترنت أصلًا.","faq2Q":"ما أنظمة التوقيع التي يدعمها KeyForge؟","faq2A":"يدعم V1 وV2 وV3. يُنصح بإبقاء V2 أو V3 مفعّلًا للتوافق مع أندرويد الحديث، ويمكنك تغيير الأنظمة في كل مرة تفتح فيها أداة التوقيع.","faq3Q":"كيف تُحفظ النسخ الاحتياطية؟","faq3A":"تُشفَّر النسخ الاحتياطية بـ AES-GCM بمفتاح مشتق من كلمة مرور تختارها، وعند الاستعادة تُدمج البيانات دون استبدال الموجود. احتفظ بكلمة المرور لأن استعادة النسخة تعتمد عليها.","faq4Q":"ما الإصدار الأخير وما متطلبات التشغيل؟","faq4A":"الإصدار الحالي 2.0، ويعمل على أندرويد 8.0 وما فوق، وهو مجاني.","description":"أنشئ ملفات Keystore ووقّع تطبيقات APK بنظم V1 وV2 وV3 وافحص الشهادات من جوالك مباشرة، دون إنترنت.","version":"الإصدار 2.0 · Android","factExtra":"بدون إنترنت","crumbHome":"الرئيسية","crumbProjects":"المشاريع","crumbApp":"KeyForge","aboutApp":"KeyForge تطبيق أندرويد مجاني لإنشاء ملفات Keystore بصيغتي JKS وPKCS12 وتوقيع ملفات APK بنظم V1 وV2 وV3 والتحقق من التوقيعات والشهادات وتصدير تقارير PDF ونسخ احتياطي مشفّر بـ AES-GCM، يعمل دون إنترنت."},"en":{"pageTitle":"KeyForge – APK Signer and Keystore Manager for Android | ShueibHub","f1Title":"Keystore management","f1Text":"Create JKS and PKCS12 files, import them, view their details and export them.","f2Title":"APK signing","f2Text":"Sign with V1, V2 and V3, and choose which schemes are preselected from Settings.","f3Title":"Signature and certificate checks","f3Text":"Verify the signature, certificate and fingerprints of any APK before you publish or install it.","f4Title":"Exportable reports","f4Text":"Export APK analysis results as a PDF report with a customizable file naming pattern.","f5Title":"Encrypted backups","f5Text":"Back up your keystores and signing presets with AES-GCM encryption and a password you choose.","f6Title":"Private by design","f6Text":"No internet permission and everything is processed locally, with Arabic and English UI and light and dark themes.","kw1":"APK signing","kw2":"Keystore manager","kw3":"Keystore generator","kw4":"JKS and PKCS12","kw5":"V1 V2 V3 signature","kw6":"sign APK on Android","kw7":"verify APK certificate","kw8":"certificate SHA-256 fingerprint","kw9":"encrypted backup","kw10":"APK report PDF","kw11":"apksigner for Android","kw12":"developer tools","faq1Q":"Does KeyForge work without an internet connection?","faq1A":"Yes. KeyForge manages keystores, signs APKs and inspects certificates locally on your phone, and it does not even request the internet permission.","faq2Q":"Which signature schemes does KeyForge support?","faq2A":"It supports V1, V2 and V3. Keep V2 or V3 enabled for modern Android, and you can still change the schemes every time you open the signer.","faq3Q":"How are backups stored?","faq3A":"Backups are encrypted with AES-GCM using a key derived from a password you choose, and restoring merges data without replacing what already exists. Keep the password safe, because restoring depends on it.","faq4Q":"What is the latest version and what does it require?","faq4A":"The current version is 2.0. It runs on Android 8.0 and above and is free.","description":"Create keystores, sign APKs with V1, V2 and V3, and inspect certificates right from your phone, fully offline.","version":"Version 2.0 · Android","factExtra":"Offline","crumbHome":"Home","crumbProjects":"Projects","crumbApp":"KeyForge","aboutApp":"KeyForge is a free Android app to create JKS and PKCS12 keystores, sign APKs with V1, V2 and V3, verify signatures and certificates, export PDF reports and keep AES-GCM encrypted backups, fully offline."}};</script>
+  <script src="/app.js" defer></script>
+</body>
+</html>
