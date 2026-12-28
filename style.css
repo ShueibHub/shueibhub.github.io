@@ -1094,3 +1094,19 @@
         border-radius: 15px;
       }
     }
+
+    .shortcuts.scroll {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+      scrollbar-width: none;
+    }
+
+    .shortcuts.scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .shortcuts.scroll .shortcut {
+      flex: 1 0 calc((100% - 30px) / 3.4);
+      scroll-snap-align: start;
+    }
