@@ -3,6 +3,9 @@
 
   const common = {
   "ar": {
+    "uiforgeRole": "معرض واجهات للمطورين على أندرويد",
+    "uiforgeShort": "تصفّح واجهات Compose وXML وHTML وغيرها، حمّل ملفاتها، وانشر تصاميمك.",
+    "uiforgeKind": "واجهات",
     "navHome": "الرئيسية",
     "navProjects": "المشاريع",
     "navAbout": "حول",
@@ -46,6 +49,9 @@
     "win11forgeIconAlt": "أيقونة تطبيق Win11Forge لنظام Android"
   },
   "en": {
+    "uiforgeRole": "UI gallery for Android developers",
+    "uiforgeShort": "Browse Compose, XML, HTML and more, download the files, and publish your designs.",
+    "uiforgeKind": "UI gallery",
     "navHome": "Home",
     "navProjects": "Projects",
     "navAbout": "About",
